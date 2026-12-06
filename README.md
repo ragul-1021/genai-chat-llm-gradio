@@ -165,7 +165,8 @@ demo.queue().launch(share=True)
 
 ### OUTPUT:
 
-<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/62593659-b9af-4a45-beed-51d67fbac479" />
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/ec7b3367-266c-4ba4-b364-08242691475c" />
+
 
 
 ### RESULT:
